@@ -1,2 +1,3 @@
-yitay-accounting-app
-​Accounting application release backup and source files.
+# yitay-accounting-app
+
+Accounting application release backup and source files.
